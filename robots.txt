@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pointnline.github.io/SOGANG-AIMBA7th/sitemap.xml
